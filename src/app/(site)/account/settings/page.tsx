@@ -1,5 +1,5 @@
 import { getCurrentUser } from '@/_dal/session.server';
-import AuthForm from '@/components/auth/AuthForm';
+import AccountPWReset from './AccountPWReset';
 
 export default async function AccountSettingsPage() {
   const user = await getCurrentUser({
@@ -14,7 +14,7 @@ export default async function AccountSettingsPage() {
       <p>{`${user.id} - ${user.role}`}</p>
 
       <div className="w-1/2">
-        <AuthForm mode="resetPw" />
+        <AccountPWReset />
       </div>
     </>
   );

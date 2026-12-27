@@ -74,7 +74,7 @@ const AuthForm = ({ mode, vKey }: AuthFormProps) => {
             {mode !== 'sendPwResetEmail' && (
               <InputWLabel
                 forIdName="password"
-                labelText={`${mode === 'resetPw' ? 'New' : ''} Password`}
+                labelText={`${mode === 'resetPw' ? 'New ' : ''}Password`}
                 inputType="password"
                 defaultValue={
                   mode === 'signup'

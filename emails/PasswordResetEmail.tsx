@@ -38,7 +38,7 @@ const PasswordResetEmail = ({
           fontStyle="normal"
         />
       </Head>
-      <Preview>MJM LLC - Password Reset</Preview>
+      <Preview>Ecomm Template - Password Reset</Preview>
 
       <Tailwind
         config={{
@@ -63,7 +63,7 @@ const PasswordResetEmail = ({
                 src="/images/MJMLogo.png"
                 width="60"
                 height="60"
-                alt="MJM LLC Logo"
+                alt="Ecomm Template Logo"
                 className="mx-auto my-0"
               />
             </Section> */}

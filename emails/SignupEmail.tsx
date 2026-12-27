@@ -41,7 +41,7 @@ const SignupEmail = ({
           fontStyle="normal"
         />
       </Head>
-      <Preview>Neon Drizzle - Verify Email</Preview>
+      <Preview>Ecomm Template - Verify Email</Preview>
 
       <Tailwind
         config={{
@@ -73,7 +73,7 @@ const SignupEmail = ({
             </Section> */}
 
             <Heading className="mx-0 my-8 p-0 text-center text-4xl font-normal text-secondary">
-              Welcome to <strong>Neon Drizzle</strong>, {displayName}!
+              Welcome to <strong>Ecomm Template</strong>, {displayName}!
             </Heading>
 
             <Section className="max-w-lg">
@@ -92,7 +92,7 @@ const SignupEmail = ({
 
               <Text className="text-start text-lg">Enjoy!</Text>
               {/* TODO: Update with actual company name and logo */}
-              <Text className="text-lg italic">The Neon Drizzle Team</Text>
+              <Text className="text-lg italic">The Ecomm Template Team</Text>
               <Section className="my-8 text-center">
                 {/* TODO: update href for use in production */}
                 <Button

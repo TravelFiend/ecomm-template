@@ -65,7 +65,7 @@ const signup = async (
 
       // TODO: update the recipient to be dynamic based on signup email
       await sendEmail({
-        subject: 'Welcome to MJM LLC!',
+        subject: 'Welcome to Ecomm Template!',
         recipients: ['mikegrace274@gmail.com'],
         template: SignupEmail,
         templateData: {
@@ -184,7 +184,7 @@ const sendPwResetEmail = async (
     }
 
     await sendEmail({
-      subject: 'MJM LLC - Reset Password',
+      subject: 'Ecomm Template - Reset Password',
       recipients: [email],
       template: PasswordResetEmail,
       templateData: {

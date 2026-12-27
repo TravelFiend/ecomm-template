@@ -30,7 +30,7 @@ const sendEmail = async <T extends Record<string, unknown>>({
     };
 
     const { data, error } = await resend.emails.send({
-      from: 'MJM LLC <onboarding@resend.dev>',
+      from: 'Ecomm Template <onboarding@resend.dev>',
       to: recipients,
       subject,
       react: createElement(template, mergedData as unknown as T)

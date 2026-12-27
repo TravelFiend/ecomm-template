@@ -6,7 +6,7 @@ export const getDefaultDocumentNode = (S: StructureBuilder) => {
 
 const structure: StructureResolver = S =>
   S.list()
-    .title('Neon Drizzle Admin')
+    .title('Ecomm Template Admin')
     .items([
       S.listItem()
         .title('Homepage')

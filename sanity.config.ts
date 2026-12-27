@@ -1,5 +1,5 @@
 import { defineConfig } from 'sanity';
-import { structureTool } from 'sanity/structure'; // needed to view studio at all
+import { structureTool } from 'sanity/structure';
 import { visionTool } from '@sanity/vision';
 import { colorInput } from '@sanity/color-input';
 import { cloudinarySchemaPlugin } from 'sanity-plugin-cloudinary';
@@ -15,8 +15,8 @@ const config = defineConfig([
     name: 'production',
     title: 'Production',
     basePath: '/admin',
-    subtitle: 'Production dataset for Neon Drizzle',
-    projectId: '133b4mp9',
+    subtitle: 'Production dataset for Ecomm Template',
+    projectId: 'o8bji94d',
     dataset: 'production',
     plugins: [
       structureTool({
@@ -36,8 +36,8 @@ const config = defineConfig([
     name: 'development',
     title: 'Development',
     basePath: '/dev-admin',
-    subtitle: 'Development dataset for Neon Drizzle',
-    projectId: '133b4mp9',
+    subtitle: 'Development dataset for Ecomm Template',
+    projectId: 'o8bji94d',
     dataset: 'development',
     plugins: [
       structureTool({

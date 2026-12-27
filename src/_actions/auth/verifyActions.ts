@@ -78,7 +78,7 @@ const resendVerificationEmail = async (
     const displayName = username ?? firstName ?? email;
 
     await sendEmail({
-      subject: 'MJM LLC - Verify your email',
+      subject: 'Ecomm Template - Verify your email',
       recipients: [email],
       template: SignupEmail,
       templateData: {
