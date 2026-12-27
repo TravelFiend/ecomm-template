@@ -25,6 +25,7 @@
     "db:push": "bunx drizzle-kit push --config=src/_drizzle/drizzle.config.ts",
     "db:gen": "bunx drizzle-kit generate --config=src/_drizzle/drizzle.config.ts",
     "db:migrate": "cross-env DB_MIGRATING=true bun run src/_drizzle/migrate.ts",
+    "db:migrate-neon": "cross-env DB_MIGRATING=true USE_NEON=true bun run src/_drizzle/migrate.ts",
     "db:seed": "cross-env DB_SEEDING=true bun run src/_drizzle/seedScripts/seedAll.ts",
     "db:studio": "bunx drizzle-kit studio --config=src/_drizzle/drizzle.config.ts"
   },

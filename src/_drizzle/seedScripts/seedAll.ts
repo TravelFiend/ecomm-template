@@ -26,6 +26,17 @@ const truncateAll = async () => {
 };
 
 const seedAll = async () => {
+  if (process.env.USE_NEON === 'true') {
+    console.error(
+      "You're trying to seed the production database. You've been denied punk!"
+    );
+  }
+
+  if (process.env.DB_SEEDING !== 'true') {
+    console.log('DB_SEEDING is not set to true. Skipping seeding.');
+    process.exit(0);
+  }
+
   try {
     await truncateAll();
 
