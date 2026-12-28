@@ -4,6 +4,6 @@ import studioConfig from '../../sanity.config.ts';
 import { renderStudio } from 'sanity';
 
 renderStudio(document.getElementById('sanity'), studioConfig, {
-  reactStrictMode: undefined,
+  reactStrictMode: false,
   basePath: '/'
 });
