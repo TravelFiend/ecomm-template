@@ -10,6 +10,7 @@ export default defineCliConfig({
    * Learn more at https://www.sanity.io/docs/cli#auto-updates
    */
   deployment: {
+    appId: 'kwgm5ui28kj4a10zqqlc2gaj',
     autoUpdates: true
   },
   typegen: {
