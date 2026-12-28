@@ -1,13 +1,25 @@
-name: neon-drizzle.sanity.studio
+name: Deploy Sanity Studio
 
 on:
   push:
     branches:
       - main
+    paths:
+      - 'studio/**'
+      - 'package.json'
+      - 'bun.lock'
 
 jobs:
   deploy-sanity:
-    uses: ./.github/workflows/deploy-sanity.yaml
-    secrets:
-      SANITY_STUDIO_HOSTNAME: ${{ secrets.SANITY_STUDIO_HOSTNAME_PROD }}
+    runs-on: ubuntu-latest
+    env:
       SANITY_AUTH_TOKEN: ${{ secrets.SANITY_API_DEPLOY_TOKEN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - uses: ./.github/actions/setup-sanity
+
+      - name: Deploy Sanity Studio & Schemas
+        working-directory: ./studio
+        run: bunx sanity deploy --yes --schema-required

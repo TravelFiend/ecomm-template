@@ -5,15 +5,10 @@ import nextVitals from 'eslint-config-next/core-web-vitals';
 import storybook from 'eslint-plugin-storybook';
 import pluginJest from 'eslint-plugin-jest';
 import drizzle from 'eslint-plugin-drizzle';
-import studio from '@sanity/eslint-config-studio';
 import importPlugin from 'eslint-plugin-import';
 
 const eslintConfig = defineConfig([
   ...nextVitals,
-  {
-    files: ['src/sanity/**/*.{js,jsx,ts,tsx}'],
-    ...studio[0]
-  },
   js.configs.recommended,
   {
     files: ['**/*.{ts,tsx}'],
@@ -53,7 +48,7 @@ const eslintConfig = defineConfig([
       'import/resolver': {
         typescript: {
           alwaysTryTypes: true,
-          project: './tsconfig.json',
+          project: `${import.meta.dirname}/tsconfig.json`,
           bun: true
         },
         node: {
