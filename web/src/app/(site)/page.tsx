@@ -3,6 +3,7 @@ import ContentBlocks from '@/components/blocks/ContentBlocks';
 
 export default async function HomePage() {
   const homepage = await getHomepage();
+
   if (!homepage) {
     return (
       <div className="flex size-full items-center justify-center">
