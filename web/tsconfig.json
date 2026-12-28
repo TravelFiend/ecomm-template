@@ -25,7 +25,6 @@
     ],
     "types": [
       "bun-types",
-      "jest",
       "@testing-library/jest-dom",
       "jest-axe",
       "@types/node"
