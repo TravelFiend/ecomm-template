@@ -19,11 +19,6 @@ const nextConfig: NextConfig = {
     'argon2',
     'pg',
     'jsdom'
-  ],
-  transpilePackages: [
-    '@sanity/ui',
-    'sanity-plugin-cloudinary',
-    'react-refractor'
   ]
 };
 
