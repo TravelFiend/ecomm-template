@@ -4,7 +4,11 @@ import ContentBlocks from '@/components/blocks/ContentBlocks';
 export default async function HomePage() {
   const homepage = await getHomepage();
   if (!homepage) {
-    throw new Error('Homepage data not found');
+    return (
+      <div className="flex size-full items-center justify-center">
+        <p>Publish a Homepage document in Sanity Studio to get started.</p>
+      </div>
+    );
   }
 
   const { contentBlocks } = homepage;
