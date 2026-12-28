@@ -1,4 +1,4 @@
-name: neon-drizzle-fe-dev.sanity.studio
+name: Validate Sanity Studio
 
 on:
   pull_request:
@@ -10,8 +10,22 @@ permissions:
   actions: write
 
 jobs:
-  deploy-sanity:
-    uses: ./.github/workflows/deploy-sanity.yaml
-    secrets:
-      SANITY_STUDIO_HOSTNAME: ${{ secrets.SANITY_STUDIO_HOSTNAME_DEV }}
-      SANITY_AUTH_TOKEN: ${{ secrets.SANITY_API_DEPLOY_TOKEN }}
+  validate-studio:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - uses: ./.github/actions/setup-sanity
+
+      - name: Extract Schema & Generate Types
+        working-directory: ./studio
+        run: bun run typegen
+
+      - name: Lint Studio
+        working-directory: ./studio
+        run: bun run test:lint
+
+      - name: Build Studio
+        working-directory: ./studio
+        run: bun run build
