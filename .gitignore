@@ -13,8 +13,9 @@ node_modules/
 coverage/
 .actignore
 
-# next.js
+# next.js & sanity
 .next/
+.sanity/
 out/
 
 # production
