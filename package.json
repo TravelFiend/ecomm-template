@@ -15,7 +15,7 @@
     "lint": "bun --cwd web lint && bun --cwd studio lint",
     "test:lint": "bun --cwd web test:lint && bun --cwd studio test:lint",
     "test:prettier": "prettier --check \"web/src/**/*.{ts,tsx}\" \"studio/**/*.{ts,tsx}\"",
-    "test": "bun --cwd web test",
+    "test": "cd web && bun test",
     "prepare": "husky"
   },
   "devDependencies": {
@@ -36,8 +36,5 @@
       "bun --cwd studio eslint --no-warn-ignored --fix",
       "prettier --write"
     ]
-  },
-  "dependencies": {
-    "ecomm-template": "."
   }
 }

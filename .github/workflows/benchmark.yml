@@ -34,7 +34,7 @@ jobs:
         run: bun test:prettier
 
       - name: Run Tests
-        run: bun test
+        run: bun run test
 
       - name: Print Summary
         run: |
