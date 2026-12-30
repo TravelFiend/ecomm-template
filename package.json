@@ -11,6 +11,7 @@
     "dev:studio": "bun --cwd studio dev",
     "build:web": "bun --cwd web build",
     "build:studio": "bun --cwd studio build",
+    "deploy:studio": "bun --cwd studio deploy",
     "typegen": "bun --cwd studio typegen",
     "lint": "bun --cwd web lint && bun --cwd studio lint",
     "test:lint": "bun --cwd web test:lint && bun --cwd studio test:lint",
