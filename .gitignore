@@ -14,8 +14,8 @@ coverage/
 .actignore
 
 # next.js & sanity
-.next/
-.sanity/
+web/.next/
+studio/.sanity/
 out/
 
 # production
